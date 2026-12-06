@@ -63,3 +63,6 @@ desktop.ini
 *.key
 token.txt
 api_keys.txt
+
+# Sensitivity check outputs
+_CHECKS/output/
